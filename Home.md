@@ -1,5 +1,5 @@
 Welcome to The Herdbook wiki!
 
-Here is a link to Henrike's experiment
+Here is a link to [[Henrike's experiment]]
 
 
