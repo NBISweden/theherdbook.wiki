@@ -10,7 +10,6 @@ book and spreading admin task to all local genebank holders.
 
 Documentation related to the project can be found [[ here | https://drive.google.com/drive/folders/15ZW7wKDEBjwhNVEXES6UYh3_mco0aXeP ]]
 
-[[images/relationships.real.large.png]]
-Here is a link to [[Henrike's experiment]]
+[[Henrike's experiment]]
 
 
