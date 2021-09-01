@@ -10,6 +10,6 @@ Documentation related to the project can be found [[ here | https://drive.google
 
 [[Database Model]]
 
-[[Henrike's experiment]]
+
 
 
