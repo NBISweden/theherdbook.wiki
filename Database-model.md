@@ -1,2 +1,2 @@
-[documentation](database/index.html)
+[documentation](./database/index.html)
 [[images/relationships.real.large.png]]
