@@ -1,1 +1,2 @@
-[Page](./database/index.html)
+[Page](./database/index.html
+<a href="./database/index.html />
