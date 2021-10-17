@@ -1,0 +1,17 @@
+hbuser
+genebank
+disease
+herd
+color
+individual
+breeding
+authenticators
+bodyfat
+individualfile
+weight
+genebankreport
+individualdisease
+usermessage
+yearlyherdreport
+herd_tracking
+schemahistory
